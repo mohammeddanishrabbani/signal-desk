@@ -2,7 +2,7 @@ name: Deploy Signal Desk to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "feat/initial-signal-desk"]
   workflow_dispatch:
 
 permissions:
